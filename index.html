@@ -313,13 +313,14 @@
             <button type="button" class="suggestion">你的专业是什么？</button>
             <button type="button" class="suggestion">你有什么兴趣爱好？</button>
             <button type="button" class="suggestion">为什么喜欢方大同？</button>
-            <button type="button" class="suggestion">最喜欢哪张专辑？</button>
+            <button type="button" class="suggestion">你喜欢 The Weeknd 吗？</button>
             <button type="button" class="suggestion surprise" id="surpriseQuestion">随机问我 ✦</button>
           </div>
           <form class="chat-input" id="chatForm">
             <input
               type="text"
               id="chatInput"
+              maxlength="500"
               aria-label="给数字分身提问"
               placeholder="问我点什么吧，比如：你擅长什么？"
               autocomplete="off"
@@ -603,6 +604,7 @@
     <p class="footer-note">© <span id="year"></span> 张景怡 · 天津大学香港理工大学深圳未来技术学院</p>
   </footer>
 
+  <script src="js/supabase-config.js"></script>
   <script src="js/main.js"></script>
   <script src="js/stars.js"></script>
   <script src="js/page-sky.js"></script>
@@ -610,7 +612,6 @@
   <script src="js/music-snow.js"></script>
   <script src="js/album-stack.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="js/supabase-config.js"></script>
   <script src="js/feedback.js"></script>
   <script src="js/fluid-cursor.js"></script>
 </body>
