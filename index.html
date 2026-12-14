@@ -29,6 +29,7 @@
         <li><a href="#albums">专辑收藏</a></li>
         <li><a href="#twin">数字分身</a></li>
         <li><a href="#courses">学习与课程</a></li>
+        <li><a href="#projects">我的项目</a></li>
         <li><a href="#timeline">成长时间线</a></li>
         <li><a href="#feedback">访客反馈</a></li>
         <li><a href="#contact">联系方式</a></li>
@@ -400,6 +401,36 @@
       </div>
     </section>
 
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">我的项目 <span>✳</span></h2>
+        <div class="portfolio-grid">
+          <article class="portfolio-card card">
+            <h3>个人主页 · y的狂想曲</h3>
+            <p>用 Vibe Coding 一点点搭建的夜晚小工作室，收藏我的音乐、成长故事和创作尝试。台灯可以点亮，专辑可以翻阅，也可以和我的数字分身聊聊天。</p>
+            <p class="portfolio-detail">HTML / CSS / JavaScript · Supabase · 千问 API</p>
+            <a class="btn btn-ghost" href="#home">逛逛我的主页 ↗</a>
+          </article>
+          <article class="portfolio-card card">
+            <h3>校园分身 · 校园生活智能平台</h3>
+            <p>我和伙伴共同制作的 Zynor 团队项目，把校园信息、3D 校园漫游、行程规划和个人记录放在一起。根据课程、时间和预算安排校园生活，也能查看地点状态、保存行程并回顾安排。</p>
+            <p class="portfolio-detail">我负责核心规划链路、校园数据与规则整理，以及规划脚本的验证。</p>
+            <p>连接校园网或校园网 VPN 后，可以直接访问正式站。</p>
+            <a class="btn btn-primary" href="http://10.200.201.210/" target="_blank" rel="noopener noreferrer">访问校园分身正式站 ↗</a>
+            <a class="btn btn-ghost" href="downloads/Zynor-campus-reproduction.zip" download="Zynor_校园分身_复现包.zip">下载复现包 ↓</a>
+            <p class="portfolio-download-note">ZIP · 约 36 MB。校外也可下载，解压后按包内指引打开本地演示。</p>
+          </article>
+          <article class="portfolio-card card">
+            <h3>WiFi 热力图 · 室内信号地图</h3>
+            <p>和小组伙伴一起探索室内 Wi-Fi 信号分布。从部分位置的实测 RSSI 出发，尝试预测其他位置的信号强度，并用五档热力图展示相对强弱，让房间里的无线信号变得看得见。</p>
+            <p class="portfolio-detail">Python · PyTorch · U-Net · RSSI 数据采集与可视化</p>
+            <p>仓库包含实测整理数据、实验代码、已训练模型和初步结果，也提供 3D 房间布局编辑器与小车自动采集模块。地图补全和五档分类仍在实验验证中。</p>
+            <a class="btn btn-primary" href="https://github.com/Jingyiz613/WiFi-RSSI-Map" target="_blank" rel="noopener noreferrer">查看 GitHub 项目 ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- 成长时间线 -->
     <section id="timeline" class="section">
       <div class="container">
@@ -614,5 +645,6 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="js/feedback.js"></script>
   <script src="js/fluid-cursor.js"></script>
+  <script src="js/project-pixels.js"></script>
 </body>
 </html>
